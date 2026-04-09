@@ -24,17 +24,17 @@ Items: wd:    <http://www.wikidata.org/wiki/>
 The main linking involved in this data comes from the relationship between mountain and mountain range. If further work was to be done in expanding the dataset, there could be several additional relevant properties pulled in from the mountain range. 
 
 ## Sample Tripples
-'''
+```
     wd:Q657225  rdf:type       wd:Q8502;
             wd:Property:P2044  "14440"^^xsd:double;
             wd:Property:P2660  "9093"^^xsd:double;
             wd:Property:P4552  wd:Q1478903 .
-'''
+```
 Human readable
 
-'''
+```
     Mount Elbert  type      Mountain;
             Elevation_ft  "14440"^^xsd:double;
             Prominence_ft  "9093"^^xsd:double;
             Mountain Range  Sawatch Range .
-'''
+```
