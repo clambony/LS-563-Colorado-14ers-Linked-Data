@@ -1,0 +1,350 @@
+@prefix p: <http://www.wikidata.org/wiki/Property:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix wd: <http://www.wikidata.org/wiki/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+wd:Q6649033  wd:Property:P2660  "377"^^xsd:double ;
+        wd:Property:P2044  "14043"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q6649033 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q502645  wd:Property:P2660  "3862"^^xsd:double ;
+        wd:Property:P2044  "14293"^^xsd:double ;
+        wd:Property:P4552  wd:Q6916494 ;
+        wd:Property:P31    wd:Q502645 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q7305571  wd:Property:P2660  "1436"^^xsd:double ;
+        wd:Property:P2044  "14041"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q7305571 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q8023165  wd:Property:P2660  "857"^^xsd:double ;
+        wd:Property:P2044  "14023"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q8023165 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6920212  wd:Property:P2660  "893"^^xsd:double ;
+        wd:Property:P2044  "14077"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6920212 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q656608  wd:Property:P2660  "1836"^^xsd:double ;
+        wd:Property:P2044  "14343"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q656608 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6924685  wd:Property:P2660  "1896"^^xsd:double ;
+        wd:Property:P2044  "14200"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6924685 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q8521770  wd:Property:P2660  "1204"^^xsd:double ;
+        wd:Property:P2044  "14070"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q8521770 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q49021787  wd:Property:P2660  "280"^^xsd:double ;
+        wd:Property:P2044  "14060"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q49021787 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5192894  wd:Property:P2660  "4827"^^xsd:double ;
+        wd:Property:P2044  "14053"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q5192894 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5351150  wd:Property:P2660  "239"^^xsd:double ;
+        wd:Property:P2044  "14159"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q5351150 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5068967  wd:Property:P2660  "301"^^xsd:double ;
+        wd:Property:P2044  "14087"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q5068967 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q7548668  wd:Property:P2660  "1152"^^xsd:double ;
+        wd:Property:P2044  "14099"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q7548668 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1317383  wd:Property:P2660  "2940"^^xsd:double ;
+        wd:Property:P2044  "14259"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q1317383 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q7640490  wd:Property:P2660  "399"^^xsd:double ;
+        wd:Property:P2044  "14065"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q7640490 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q8522735  wd:Property:P2660  "768"^^xsd:double ;
+        wd:Property:P2044  "14155"^^xsd:double ;
+        wd:Property:P4552  wd:Q6916494 ;
+        wd:Property:P31    wd:Q8522735 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5365433  wd:Property:P2660  "342"^^xsd:double ;
+        wd:Property:P2044  "14048"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q5365433 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q2565993  wd:Property:P2660  "1635"^^xsd:double ;
+        wd:Property:P2044  "14021"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q2565993 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q2328749  rdf:type  wd:Q46831 .
+
+wd:Q4245165  wd:Property:P2660  "2360"^^xsd:double ;
+        wd:Property:P2044  "14421"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q4245165 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1950397  wd:Property:P2660  "720"^^xsd:double ;
+        wd:Property:P2044  "14065"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q1950397 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6919868  wd:Property:P2660  "312"^^xsd:double ;
+        wd:Property:P2044  "14178"^^xsd:double ;
+        wd:Property:P4552  wd:Q6916494 ;
+        wd:Property:P31    wd:Q6919868 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q8024325  wd:Property:P2660  "2187"^^xsd:double ;
+        wd:Property:P2044  "14093"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q8024325 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1470027  rdf:type  wd:Q46831 .
+
+wd:Q657225  wd:Property:P2660  "9093"^^xsd:double ;
+        wd:Property:P2044  "14440"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q657225 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q3382311  wd:Property:P2660  "1025"^^xsd:double ;
+        wd:Property:P2044  "14171"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q3382311 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q49071097  wd:Property:P2660  "3113"^^xsd:double ;
+        wd:Property:P2044  "14022"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q49071097 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q740336  wd:Property:P2660  "2770"^^xsd:double ;
+        wd:Property:P2044  "14278"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q740336 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q665321  wd:Property:P2660  "5530"^^xsd:double ;
+        wd:Property:P2044  "14115"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q665321 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6920656  wd:Property:P2660  "1024"^^xsd:double ;
+        wd:Property:P2044  "14090"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q6920656 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1788964  wd:Property:P2660  "1961"^^xsd:double ;
+        wd:Property:P2044  "14428"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q1788964 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q495794  wd:Property:P2660  "3050"^^xsd:double ;
+        wd:Property:P2044  "14158"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q495794 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6879597  wd:Property:P2660  "847"^^xsd:double ;
+        wd:Property:P2044  "14074"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6879597 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6924620  wd:Property:P2660  "4024"^^xsd:double ;
+        wd:Property:P2044  "14252"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q6924620 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q2122147  wd:Property:P2660  "1125"^^xsd:double ;
+        wd:Property:P2044  "14271"^^xsd:double ;
+        wd:Property:P4552  wd:Q6916494 ;
+        wd:Property:P31    wd:Q2122147 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6923050  wd:Property:P2660  "2177"^^xsd:double ;
+        wd:Property:P2044  "14204"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6923050 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1331413  rdf:type  wd:Q46831 .
+
+wd:Q6921848  wd:Property:P2660  "1542"^^xsd:double ;
+        wd:Property:P2044  "14048"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q6921848 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q945543  wd:Property:P2660  "457"^^xsd:double ;
+        wd:Property:P2044  "14203"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q945543 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q7641544  wd:Property:P2660  "501"^^xsd:double ;
+        wd:Property:P2044  "14007"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q7641544 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6916494  rdf:type  wd:Q46831 .
+
+wd:Q6924826  wd:Property:P2660  "2113"^^xsd:double ;
+        wd:Property:P2044  "14011"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6924826 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q4245453  wd:Property:P2660  "2503"^^xsd:double ;
+        wd:Property:P2044  "14276"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q4245453 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6923597  wd:Property:P2660  "850"^^xsd:double ;
+        wd:Property:P2044  "14043"^^xsd:double ;
+        wd:Property:P4552  wd:Q6916494 ;
+        wd:Property:P31    wd:Q6923597 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1478903  rdf:type  wd:Q46831 .
+
+wd:Q8522694  wd:Property:P2660  "1619"^^xsd:double ;
+        wd:Property:P2044  "14231"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q8522694 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1950460  wd:Property:P2660  "2770"^^xsd:double ;
+        wd:Property:P2044  "14271"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q1950460 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5647436  wd:Property:P2660  "1908"^^xsd:double ;
+        wd:Property:P2044  "14058"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q5647436 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q2165526  rdf:type  wd:Q46831 .
+
+wd:Q7673004  wd:Property:P2660  "455"^^xsd:double ;
+        wd:Property:P2044  "14162"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q7673004 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q8522740  wd:Property:P2660  "1423"^^xsd:double ;
+        wd:Property:P2044  "14010"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q8522740 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q670233  wd:Property:P2660  "5326"^^xsd:double ;
+        wd:Property:P2044  "14351"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q670233 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q576184  wd:Property:P2660  "4277"^^xsd:double ;
+        wd:Property:P2044  "14321"^^xsd:double ;
+        wd:Property:P4552  wd:Q2165526 ;
+        wd:Property:P31    wd:Q576184 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5050217  wd:Property:P2660  "2365"^^xsd:double ;
+        wd:Property:P2044  "14279"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q5050217 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q2803733  wd:Property:P2660  "560"^^xsd:double ;
+        wd:Property:P2044  "14275"^^xsd:double ;
+        wd:Property:P4552  wd:Q1470027 ;
+        wd:Property:P31    wd:Q2803733 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5035913  wd:Property:P2660  "1750"^^xsd:double ;
+        wd:Property:P2044  "14137"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q5035913 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6922631  wd:Property:P2660  "653"^^xsd:double ;
+        wd:Property:P2044  "14160"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6922631 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q1400310  wd:Property:P2660  "2336"^^xsd:double ;
+        wd:Property:P2044  "14163"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q1400310 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q5184628  wd:Property:P2660  "4554"^^xsd:double ;
+        wd:Property:P2044  "14300"^^xsd:double ;
+        wd:Property:P4552  wd:Q2328749 ;
+        wd:Property:P31    wd:Q5184628 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q7263271  wd:Property:P2660  "1638"^^xsd:double ;
+        wd:Property:P2044  "14025"^^xsd:double ;
+        wd:Property:P4552  wd:Q1331413 ;
+        wd:Property:P31    wd:Q7263271 ;
+        rdf:type           wd:Q8502 .
+
+wd:Q6919666  wd:Property:P2660  "1337"^^xsd:double ;
+        wd:Property:P2044  "14203"^^xsd:double ;
+        wd:Property:P4552  wd:Q1478903 ;
+        wd:Property:P31    wd:Q6919666 ;
+        rdf:type           wd:Q8502 .
