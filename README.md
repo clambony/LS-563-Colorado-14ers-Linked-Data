@@ -23,6 +23,10 @@ Items: wd:    <http://www.wikidata.org/wiki/>
 
 The main linking involved in this data comes from the relationship between mountain and mountain range. If further work was to be done in expanding the dataset, there could be several additional relevant properties pulled in from the mountain range. 
 
+Similarly difficulty is also a URI, because it can link you to other peaks with the same difficulty. 
+
+Prominence and Elevation are naturally literals, because they just describe a measurement.
+
 ## Sample Tripples
 ```
     wd:Q657225  rdf:type       wd:Q8502;
